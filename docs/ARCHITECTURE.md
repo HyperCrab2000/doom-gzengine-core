@@ -75,3 +75,11 @@ Build with Emscripten (`-sMODULARIZE`, `-sALLOW_MEMORY_GROWTH`). No GL linkage i
 
 **100% line coverage of GZDoom is not a project goal.**  
 **100% fixture corpus pass rate is.**
+
+## Testing
+
+| Doc | Scope |
+|-----|-------|
+| [TESTING.md](./TESTING.md) | This repo — GZTICK codec, planned tick corpus |
+| [../../docs/TESTING.md](../../docs/TESTING.md) | Workspace-wide guide |
+| [../gzdoom-project/docs/PARITY-TOOLS.md](../gzdoom-project/docs/PARITY-TOOLS.md) | `-dumpgztick` (planned) |

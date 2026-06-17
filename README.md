@@ -24,6 +24,8 @@ GZDoom combines rendering and simulation in one binary. This project **splits**:
 
 The browser host loads **two WASM modules** and passes patch streams each frame. See `docs/ARCHITECTURE.md`.
 
+**Testing:** [docs/TESTING.md](./docs/TESTING.md) · workspace [../docs/TESTING.md](../docs/TESTING.md)
+
 ## Install (local dev)
 
 ```bash
@@ -55,6 +57,15 @@ npm publish
 | [doom-wad-core](https://github.com/HyperCrab2000/doom-wad-core) | WAD parse, GZSTATE export |
 | doom-wad-lab | Browser app, Classic renderer, parity tools |
 | gzdoom-project | Fork with `-dumpgzstate`, `-dumpgztick` (planned) |
+
+## Documentation
+
+| Doc | Topic |
+|-----|-------|
+| [docs/TESTING.md](./docs/TESTING.md) | Test layers (scaffold + planned tick corpus) |
+| [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) | Engine vs renderer |
+| [docs/GZTICK-v0.md](./docs/GZTICK-v0.md) | Wire format |
+| [../docs/TESTING.md](../docs/TESTING.md) | Workspace-wide testing guide |
 
 ## License
 
